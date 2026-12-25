@@ -1,6 +1,7 @@
 % ==========================================================
 %  support-material.cls — 本科教学改革研究项目《支撑材料》排版样式类（通用模板）
 %  版本：v1.0（2026-12-26）
+%  开发者：tsingke · tsingke@sdnu.edu.cn
 %  编译：xelatex main.tex（运行 2—3 次；或 latexmk -xelatex main.tex）
 %
 %  最简用法：

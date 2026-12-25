@@ -174,6 +174,12 @@ latexmk -xelatex main.tex
 - `figures/demo-*.jpg` 为生成的占位图，`figures/logo.png` 为占位校徽；
 - 替换为真实材料时，请确认你拥有所附证书、截图、论文等材料的公开或使用权利，并自行做好个人信息脱敏。
 
+## 开发者信息
+
+- 开发者：tsingke
+- 邮箱：tsingke@sdnu.edu.cn
+- GitHub：https://github.com/tsingke
+
 ## License
 
 [MIT](LICENSE)
