@@ -1,0 +1,37 @@
+% ==========================================================
+%  本科教学改革研究项目 · 支撑材料（LaTeX 模板 · 示例工程）
+%  编译：xelatex main.tex（运行 2—3 次；或 latexmk -xelatex main.tex）
+%  版式样式：support-material.cls   项目信息：metadata.tex   内容：sections/*.tex
+% ==========================================================
+\documentclass{support-material}
+
+\input{metadata}
+
+\begin{document}
+
+% ---------------- 封面 ----------------
+\makecover
+
+% ---------------- 目录（罗马数字页码 I、II、III…） ----------------
+\pagenumbering{Roman}%
+\pagestyle{tocpage}%
+\tableofcontents
+\label{SupportTOCLast}%
+\clearpage
+
+% ---------------- 正文：从第 1 页开始编号 ----------------
+\pagestyle{smfancy}%
+\pagenumbering{arabic}%
+
+% ---------------- 正文：六大类支撑材料（每类首含分部标题页） ----------------
+\input{sections/01_qualification}
+\input{sections/02_teaching_reform}
+\input{sections/03_research}
+\input{sections/04_course_resources}
+\input{sections/05_platforms}
+\input{sections/06_student_achievements}
+
+% ---------------- 封底 ----------------
+\backcover
+
+\end{document}
